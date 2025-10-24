@@ -1,12 +1,54 @@
-# React + Vite
+# Currency Converter
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A real-time currency conversion web application that allows users to convert currencies instantly using accurate, up-to-date exchange rates.
 
-Currently, two official plugins are available:
+## 🚀 Features
+- Real-time currency conversion with live exchange rates.
+- User-friendly and responsive interface built with React and Tailwind CSS.
+- Fast performance using Vite as the development and build tool.
+- Lightweight and optimized for smooth user experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🛠️ Technologies Used
+- **React** – For building dynamic user interfaces.
+- **Vite** – Fast build tool for modern web apps.
+- **Tailwind CSS** – Utility-first CSS framework for styling.
+- **PostCSS** – For processing CSS.
+- **ESLint** – JavaScript linter for code quality.
+- **Git** – Version control system.
 
-## Expanding the ESLint configuration
+## 📁 Project Structure
+```
+Currency-Converter/
+├── public/ # Static assets (HTML, images, etc.)
+├── src/ # Source code
+│ ├── components/ # Reusable UI components
+│ ├── App.jsx # Main React component
+│ └── index.js # Entry point for React
+├── .gitignore # Git ignore rules
+├── package.json # Project dependencies and scripts
+├── tailwind.config.js # Tailwind CSS configuration
+├── postcss.config.js # PostCSS configuration
+└── vite.config.js # Vite configuration
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+## 🔧 Installation & Setup
+1. **Clone the repository:**  
+```
+git clone https://github.com/kishangupta2023/Currency-Converter.git
+cd Currency-Converter
+npm install
+npm run dev
+```
+
+
+📸 Screenshots
+![Currency Converter Screenshot](./public/currency_converter.png)
+
+👤 Author
+
+Kishan Gupta
+[GitHub](https://github.com/kishangupta2023)
+ | Email: kishangupta3003@gmail.com
+
+
