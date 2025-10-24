@@ -1,0 +1,24 @@
+<svg
+    width="128"
+    height="128"
+    viewBox="0 0 128 128"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+>
+  <circle cx="64" cy="64" r="64" fill="#4F46E5"/>
+  
+  <!-- Horizontal Arrows (Conversion) -->
+  <path d="M40 60H88" stroke="white" stroke-width="6" stroke-linecap="round"/>
+  <path d="M88 60L80 52" stroke="white" stroke-width="6" stroke-linecap="round"/>
+  <path d="M88 60L80 68" stroke="white" stroke-width="6" stroke-linecap="round"/>
+  
+  <path d="M88 68H40" stroke="white" stroke-width="6" stroke-linecap="round"/>
+  <path d="M40 68L48 60" stroke="white" stroke-width="6" stroke-linecap="round"/>
+  <path d="M40 68L48 76" stroke="white" stroke-width="6" stroke-linecap="round"/>
+  
+  <!-- Globe Grid Lines -->
+  <path d="M64 24V104" stroke="white" stroke-width="2" stroke-dasharray="4 4"/>
+  <path d="M24 64H104" stroke="white" stroke-width="2" stroke-dasharray="4 4"/>
+  <path d="M40 40L88 88" stroke="white" stroke-width="2" stroke-dasharray="4 4"/>
+  <path d="M88 40L40 88" stroke="white" stroke-width="2" stroke-dasharray="4 4"/>
+</svg>
